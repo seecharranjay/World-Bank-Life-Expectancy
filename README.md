@@ -135,6 +135,12 @@ Ensure that `world_bank_data.csv` is accessible from the notebook's working dire
 
 Future research could incorporate multiple years of development data, additional socioeconomic indicators, regional analysis, alternative missing-data strategies, and more rigorous validation techniques.
 
+## Blog Post
+
+For a nontechnical summary of the findings and their implications, read my published article:
+
+[What Really Predicts How Long We Live? A Data-Driven Look at Global Life Expectancy]([YOUR_MEDIUM_URL](https://medium.com/@jayaseech/what-really-predicts-how-long-we-live-a-data-driven-look-at-global-life-expectancy-c321f38f6422?sharedUserId=jayaseech))
+
 ## Acknowledgments
 
 - World Bank — World Development Indicators
